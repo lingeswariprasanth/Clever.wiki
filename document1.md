@@ -33,12 +33,17 @@ similarly if we **modify** something in that file we use the same process `add->
     * It is used to get the .git file in the Library for new repositories.
 8. git remote add origin:
     * It used to add a remote repository to your local Git repository.
-9. git branch:
+9. git branch -a:
     * It is used to know the name of the branches  (main, master, or other created branches) available to push or pull.
 10. git branch -M main: 
     * It is used to change the branch from to another.
 11. git checkout  `branch name` :
-    * It is used to enter the wanted branch.
+    * It is used to enter the wanted branch. Branch name = wanted branch. 
+`Similarly we can use these commands to pull the changes from git to Vs editor.`
+12. git diff 'branch name' : 
+    * It gives the difference between the 'branch name' with 'main' branch(where we are now in)
+13. git merge 'branch name' : 
+    * To merge the 'branch name' with main branch
 
 
  
