@@ -17,4 +17,29 @@
 * Now we can `add` `modify` `delete` the file. 
 Usage of **GIT COMMANDS**
 1. git clone:
->> Type git clone and give origin link from repository-
+   * Type git clone and give origin link from repository -> Now we connected the GIT repository with VS Editor.
+2. cd- change directory:
+   * It is used to go back to select the folder.
+3. git status:
+   * Create new file in VS Editor-> type *git status* to know the status of the file (untracked, added, deleted)
+4. git add:
+   * Now the created new file is in untracked status-> type *git add* 
+5. git commit:
+   * Type *commit and give the commit message (-m new file created)*. It is used to commit(save) the file which is in staging(waiting) Area. 
+6. git push:
+   * Type *git push origin main*. It is used to push the changes towards git. Now we get the file in Git.
+similarly if we **modify** something in that file we use the same process `add->commit->push`.
+7. git init:
+    * It is used to get the .git file in the Library for new repositories.
+8. git remote add origin:
+    * It used to add a remote repository to your local Git repository.
+9. git branch:
+    * It is used to know the name of the branches  (main, master, or other created branches) available to push or pull.
+10. git branch -M main: 
+    * It is used to change the branch from to another.
+11. git checkout  `branch name` :
+    * It is used to enter the wanted branch.
+
+
+ 
+
