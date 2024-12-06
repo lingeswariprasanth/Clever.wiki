@@ -43,7 +43,24 @@ similarly if we **modify** something in that file we use the same process `add->
 12. git diff 'branch name' : 
     * It gives the difference between the 'branch name' with 'main' branch(where we are now in)
 13. git merge 'branch name' : 
-    * To merge the 'branch name' with main branch
+    * To merge the 'branch name' with main branch.
+14. pull request
+    * If we don't have access for main repository. 
+In that time we rise the `pull request` (notification) to BOSS(who has access for main) to add the changes to main branch.
+    * Select *pull request* tab 
+    * It is done at github page-> new pull request-> select the branch which you want to merge with main-> click *create pull request*-> create pull request. Then he will merge the branch with main.
+15. git branch 'branch name' : 
+    * Is used to create new branches for main branch.
+16. merge conflict:
+    * If we have two branches under main branch. (eg: In main city:none, In branch1 city:bangalore, In branch2 city:chennai)
+Now we are going to merge two branches with main. what will the main take bangalore or chennai. This is called **conflict**.
+now rise pull request from branch1 to main. now there is no conflict. So it changed to bangalore.
+Now rise the pull request from branch2 to main. Now the git get confused. Click `Resolve conflicts`.
+set what e want.-> mark as resolved-> commit merge. Then BOSS will merge the branch with main.
+17. git pull origin main: 
+   *This is used to pull the changes from branch1 to branch2 . 
+
+
 
 
  
