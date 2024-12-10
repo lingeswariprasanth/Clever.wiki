@@ -59,6 +59,12 @@ Now rise the pull request from branch2 to main. Now the git get confused. Click 
 set what e want.-> mark as resolved-> commit merge. Then BOSS will merge the branch with main.
 17. git pull origin main: 
    *This is used to pull the changes from branch1 to branch2 . 
+18. git rebase:
+   *The git rebase command changes the base of a branch in Git, making it appear as if the branch was created from a different commit. This is done by creating new commits and applying them to the specified base. 
+19. git stash:
+   *Use git stash when you want to record the current state of the working directory and the index, but want to go back to a clean working directory.
+20. git stash pop:
+   * The git stash pop command lets a developer move their most recently shelved changes into their working directory, and also delete that popped stash upon command completion.
 
 
 
