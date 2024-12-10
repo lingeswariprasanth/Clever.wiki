@@ -15,6 +15,7 @@
 * Create new folder for saving the files created from VS Editor.
 * Now open the same folder in VS Editor.
 * Now we can `add` `modify` `delete` the file. 
+
 Usage of **GIT COMMANDS**
 1. git clone:
    * Type git clone and give origin link from repository -> Now we connected the GIT repository with VS Editor.
@@ -58,11 +59,11 @@ now rise pull request from branch1 to main. now there is no conflict. So it chan
 Now rise the pull request from branch2 to main. Now the git get confused. Click `Resolve conflicts`.
 set what e want.-> mark as resolved-> commit merge. Then BOSS will merge the branch with main.
 17. git pull origin main: 
-   *This is used to pull the changes from branch1 to branch2 . 
+   * This is used to pull the changes from branch1 to branch2 . 
 18. git rebase:
-   *The git rebase command changes the base of a branch in Git, making it appear as if the branch was created from a different commit. This is done by creating new commits and applying them to the specified base. 
+   * The git rebase command changes the base of a branch in Git, making it appear as if the branch was created from a different commit. This is done by creating new commits and applying them to the specified base. 
 19. git stash:
-   *Use git stash when you want to record the current state of the working directory and the index, but want to go back to a clean working directory.
+   * Use git stash when you want to record the current state of the working directory and the index, but want to go back to a clean working directory.
 20. git stash pop:
    * The git stash pop command lets a developer move their most recently shelved changes into their working directory, and also delete that popped stash upon command completion.
 
